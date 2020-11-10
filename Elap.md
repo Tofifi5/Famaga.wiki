@@ -1,0 +1,6 @@
+
+[Univer](https://www.tapatalk.com/groups/wmforum/bosch-rexrotn-t119.html) comenzó su actividad en el campo de la automatización industrial en la década de 1970 con la introducción de la primera serie de válvulas neumáticas y Poppet. En las décadas siguientes, una creciente gama de tecnológicamente avanzada y original, componentes neumáticos, ha permitido el crecimiento y desarrollo de la empresa, que se ha convertido en una de las mayores empresas italianas en el campo de la producción de dispositivos para la automatización industrial.
+
+En 2000, después de años de experiencia en el suministro de componentes neumáticos para el mercado automotriz, se fundó el departamento de la industria automotriz. Los clientes más importantes de la marca en este segmento son marcas como AUDI, Fiat, Ford, IVECO, Mercedes, Opel, el grupo francés PSA (Peugeot Citroen), Renault, Seat, Volkswagen, Volvo. Los productos de la marca ofrecen un alto grado de automatización de la producción de ensamblaje, la combinación de soluciones tecnológicas flexibles con alta confiabilidad y larga vida útil.
+
+En este momento, la compañía es uno de los líderes del mercado italiano para la producción y venta de equipos neumáticos (cilindros neumáticos, colectores neumáticos, pneumoklapane) Representante oficial https://mx.famaga.com/
